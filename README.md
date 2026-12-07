@@ -1,6 +1,6 @@
 # GuardAI - DIO Agent especializado em Análise de Vulnerabilidades
 
-## O que eu fiz
+## O que foi feito.
 
 Especializei o DIO Agent para agir como um mentor de AppSec / Blue Team.
 
