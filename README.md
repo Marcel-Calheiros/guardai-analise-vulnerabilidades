@@ -8,7 +8,7 @@ Em vez de responder direto, ele primeiro pergunta o contexto, depois avalia impa
 
 Escolhi essa especialização porque é o que um profissional de segurança faz na vida real: ele não sai dando comando sem saber onde está rodando, quem acessa e qual dado está em risco.
 
-## Quais arquivos criei ou alterei
+## Arquivos criados ou alterados.
 
 ### Criados
 
