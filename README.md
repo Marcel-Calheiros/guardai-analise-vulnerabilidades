@@ -25,8 +25,8 @@ Escolhi essa especialização porque é o que um profissional de segurança faz 
 ## Como rodar o agente no harness
 
 1. Clone este repositório ou baixe o ZIP
-2. Abra um terminal **dentro** da pasta do projeto. Se abrir em outro lugar, o 【entity-Hermes¦canonical_name=Hermes】 não encontra seus arquivos.
-3. Rode o 【entity-Hermes¦canonical_name=Hermes】 seguindo a documentação indicada no README original do DIO Agent
+2. Abra um terminal **dentro** da pasta do projeto. Se abrir em outro lugar, o Hermes não encontra seus arquivos.
+3. Rode o Hermes seguindo a documentação indicada no README original do DIO Agent
 4. Peça ao agente para analisar o `app.py` como especialista em AppSec
 
 Exemplo de prompt para testar:
