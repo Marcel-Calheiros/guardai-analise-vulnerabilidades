@@ -49,7 +49,9 @@ Também escolhi a regra de ouro: **perguntar o contexto antes de sugerir qualque
 4. Confirme que o SQL Injection foi mitigado
 
 ##
-Correção sobre os prints:
 
-O que protege não são as aspas duplas, é o ? separando dado de comando.
-Correção do MITRE: T1190 - Exploit Public-Facing Application. E não é “seguro para produção”, é “SQL Injection mitigado nesse trecho”.
+Nota:
+
+Correção do MITRE: T1190 - Exploit Public-Facing Application.
+Tem que usar o ? porque ele separa o que a pessoa digitou do comando. Assim o banco não confunde dado com comando.
+Esse ataque parece simples, mas ainda é muito usado porque muita gente não sabe disso, e deixa uma brecha grande para atacantes.
