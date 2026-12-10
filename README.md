@@ -48,11 +48,11 @@ Também escolhi a regra de ouro: **perguntar o contexto antes de sugerir qualque
 3. Peça uma nova varredura no código corrigido
 4. Confirme que o SQL Injection foi mitigado
 
-## 1-Nota: 
+## 1- Nota: 
 
 Teste feito com modelo local via Ollama / qwen2.5:1.5b rodando em container Docker, de forma fechada e local, sem conta externa e sem mandar código pra fora. Não é só demonstração, é prova de conceito com controle total do ambiente.
 
-## 2-Nota:
+## 2- Nota:
 
 Correção do MITRE: T1190 - Exploit Public-Facing Application.
 Tem que usar o ? porque ele separa o que a pessoa digitou do comando. Assim o banco não confunde dado com comando.
